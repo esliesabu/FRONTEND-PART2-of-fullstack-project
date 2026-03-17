@@ -1,1 +1,2 @@
-# FRONTEND-PART2-of-fullstack-project
+<!DOCTYPE>
+<html>
